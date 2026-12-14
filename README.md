@@ -22,4 +22,4 @@ Looking for an **internship from April 2027** (full-stack or AI/ML).
 - 🥈 2nd Place, JUMP Thailand Hackathon 2026 (BrailleBox)
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/teerapat-promchaisri-5b0359448/) · teerapatpromchaisri@gmail.com
+[LinkedIn](https://www.linkedin.com/in/teerapat-promchaisri/) · teerapatpromchaisri@gmail.com
